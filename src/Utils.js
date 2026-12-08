@@ -41,6 +41,7 @@ export const cargar = (k, def) => {
     const v = localStorage.getItem(k);
     return v ? JSON.parse(v) : def;
   } catch {
+    console.error("Error al cargar desde localStorage");
     return def;
   }
 };
@@ -48,7 +49,7 @@ export const guardar = (k, v) => {
   try {
     localStorage.setItem(k, JSON.stringify(v));
   } catch {
-    /* sin almacenamiento */
+    console.error("Error al guardar en localStorage");
   }
 };
 export const money = (n) => "S/ " + Number(n).toFixed(2);

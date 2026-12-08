@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { RE, money, esHoy } from "../Utils";
+import { RE, money, esHoy } from "../utils";
 
 const ICONOS = ["📦", "🍚", "🥛", "🥖", "☕", "🍎", "🫒", "🥩", "🧴", "🍫"];
 const VACIO = { nombre: "", precio: "", stock: "", icono: "📦" };

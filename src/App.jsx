@@ -3,7 +3,7 @@ import "./App.css";
 import Login from "./components/Login";
 import Admin from "./components/Admin";
 import Cajero from "./components/Cajero";
-import { USUARIOS_INICIALES, PRODUCTOS_INICIALES, cargar, guardar } from "./Utils";
+import { USUARIOS_INICIALES, PRODUCTOS_INICIALES, cargar, guardar } from './utils';
 
 function Reloj() {
   const [t, setT] = useState(new Date());

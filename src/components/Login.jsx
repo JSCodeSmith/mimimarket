@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { RE } from "../Utils";
+import { RE } from "../utils";
 
 export default function Login({ usuarios = [], onLogin }) {
   const [f, setF] = useState({ user: "", pass: "" });

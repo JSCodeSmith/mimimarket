@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { money } from "../Utils";
+import { money } from "../utils";
 
 export default function Cajero({ sesion, productos, setProductos, ventas, setVentas }) {
   const [sec, setSec] = useState("vender");
